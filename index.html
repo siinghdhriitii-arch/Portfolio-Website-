@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thakur Dhriti Singh | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap');
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 24px;
+        }
+
+        .gradient-bg {
+            background: linear-gradient(120deg, #fff5f7 0%, #f0fff4 50%, #fffdf0 100%);
+        }
+
+        .btn-animated {
+            transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .btn-animated:hover {
+            transform: scale(1.05) translateY(-2px);
+        }
+
+        .reveal-text {
+            clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+        }
+
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: #ffccd5; border-radius: 10px; }
+    </style>
+</head>
+
+<body class="gradient-bg">
+
+    <!-- NAVBAR -->
+    <nav class="fixed top-0 w-full z-50 px-6 py-4 flex justify-between items-center backdrop-blur-md">
+        <div class="text-xl font-extrabold tracking-tighter text-gray-800 underline decoration-pink-300">
+            TDS.
+        </div>
+
+        <div class="hidden md:flex gap-8 font-medium text-gray-600">
+            <a href="#about" class="hover:text-pink-500 transition-colors">About</a>
+            <a href="#experience" class="hover:text-yellow-600 transition-colors">Experience</a>
+            <a href="#create" class="hover:text-green-500 transition-colors">Contact</a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="min-h-screen flex flex-col justify-center items-center text-center px-4">
+        <div class="reveal-text">
+            <h1 id="hero-name" class="text-5xl md:text-7xl font-extrabold text-gray-900 mb-6 leading-none">
+                THAKUR <br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-pink-400 to-green-400">
+                    DHRITI SINGH
+                </span>
+            </h1>
+        </div>
+
+        <p id="hero-sub" class="max-w-xl text-lg md:text-xl text-gray-600 mb-10 opacity-0">
+            BCA student blending technology, marketing, and content creation with a passion for data-driven storytelling.
+        </p>
+
+        <div class="flex flex-col md:flex-row gap-4 opacity-0 hero-btns">
+            <a href="cv.pdf" download="Thakur_Dhriti_Singh_Resume.pdf"
+               class="px-8 py-4 bg-pink-100 text-pink-600 rounded-2xl font-bold shadow-sm btn-animated border border-pink-200 text-center">
+                Download Resume
+            </a>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-24 px-6 max-w-6xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div class="glass-card p-8 md:p-12 shadow-xl about-card">
+                <h2 class="text-4xl font-bold mb-6 text-gray-800">About Me</h2>
+                <p class="text-gray-600 leading-relaxed mb-6">
+                    I thrive at the intersection of logical code and creative strategy. Currently pursuing my BCA,
+                    I maintain a high academic standard while actively shaping digital brands.
+                </p>
+
+                <div class="flex items-center gap-4 p-4 bg-yellow-50 rounded-xl border border-yellow-100">
+                    <div class="p-3 bg-yellow-200 rounded-lg">
+                        <i data-lucide="graduation-cap"></i>
+                    </div>
+                    <div>
+                        <p class="text-sm font-bold">ICFAI University</p>
+                        <p class="text-xs text-gray-500">CGPA: 9.24</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="space-y-6">
+                <div class="p-6 glass-card border-l-4 border-l-pink-400 skill-item">
+                    <h3 class="font-bold">Content Creator</h3>
+                    <p class="text-sm text-gray-500">Building communities and crafting viral narratives.</p>
+                </div>
+                <div class="p-6 glass-card border-l-4 border-l-green-400 skill-item">
+                    <h3 class="font-bold">Data Scientist</h3>
+                    <p class="text-sm text-gray-500">Turning raw numbers into actionable business insights.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="py-24 px-6 bg-white/50">
+        <h2 class="text-center text-4xl font-extrabold mb-16">Career Journey</h2>
+
+        <div class="max-w-4xl mx-auto space-y-12 relative">
+            <div class="absolute left-0 md:left-1/2 h-full w-1 bg-pink-100 -translate-x-1/2 hidden md:block"></div>
+
+            <div class="relative flex flex-col md:flex-row items-center gap-8 exp-card">
+                <div class="flex-1 md:text-right">
+                    <h4 class="text-xl font-bold text-pink-500">Social Media Manager</h4>
+                    <p class="font-semibold text-gray-700">CYCS</p>
+                </div>
+                <div class="w-12 h-12 bg-pink-400 rounded-full z-10 hidden md:flex items-center justify-center text-white shadow-lg">1</div>
+                <div class="flex-1 glass-card p-6">
+                    Managing digital presence and driving engagement through strategic content.
+                </div>
+            </div>
+
+            <div class="relative flex flex-col md:flex-row-reverse items-center gap-8 exp-card">
+                <div class="flex-1 text-left">
+                    <h4 class="text-xl font-bold text-green-600">Digital Marketing Intern</h4>
+                    <p class="font-semibold text-gray-700">CodeCrux</p>
+                </div>
+                <div class="w-12 h-12 bg-green-400 rounded-full z-10 hidden md:flex items-center justify-center text-white shadow-lg">2</div>
+                <div class="flex-1 glass-card p-6">
+                    Optimizing SEO and performance marketing campaigns for tech products.
+                </div>
+            </div>
+
+            <div class="relative flex flex-col md:flex-row items-center gap-8 exp-card">
+                <div class="flex-1 md:text-right">
+                    <h4 class="text-xl font-bold text-yellow-600">Data Science Intern</h4>
+                    <p class="font-semibold text-gray-700">Acmegrade</p>
+                </div>
+                <div class="w-12 h-12 bg-yellow-400 rounded-full z-10 hidden md:flex items-center justify-center text-white shadow-lg">3</div>
+                <div class="flex-1 glass-card p-6">
+                    Developing predictive models and analyzing complex datasets.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="py-20 px-6 bg-black text-white">
+        <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+            <div>
+                <p class="text-5xl font-extrabold text-pink-400 mb-2 counter" data-target="9.24">0</p>
+                <p class="uppercase tracking-widest text-sm opacity-60">Academic CGPA</p>
+            </div>
+            <div>
+                <p class="text-5xl font-extrabold text-green-400 mb-2 counter" data-target="28000">0</p>
+                <p class="uppercase tracking-widest text-sm opacity-60">Followers Community</p>
+            </div>
+            <div>
+                <p class="text-5xl font-extrabold text-yellow-400 mb-2 counter" data-target="3">0</p>
+                <p class="uppercase tracking-widest text-sm opacity-60">Internships Completed</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="create" class="py-24 px-6 text-center">
+        <h2 class="text-5xl font-bold mb-8">Let’s Create Together</h2>
+
+        <div class="flex justify-center gap-6">
+            <a href="https://www.linkedin.com/in/thakur-dhriti-singh-46b031304/" target="_blank"
+               class="p-4 bg-white shadow-lg rounded-2xl hover:bg-pink-50 transition-all">
+                <i data-lucide="linkedin" class="text-blue-600"></i>
+            </a>
+
+            <a href="mailto:siinghdhriitii@gmail.com"
+               class="p-4 bg-white shadow-lg rounded-2xl hover:bg-pink-50 transition-all">
+                <i data-lucide="mail" class="text-pink-500"></i>
+            </a>
+
+            <a href="https://www.instagram.com/trullydhrii/" target="_blank"
+               class="p-4 bg-white shadow-lg rounded-2xl hover:bg-pink-50 transition-all">
+                <i data-lucide="instagram" class="text-purple-600"></i>
+            </a>
+        </div>
+
+        <p class="mt-12 text-gray-400 text-sm">
+            © 2025 Thakur Dhriti Singh. All rights reserved.
+        </p>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+        gsap.registerPlugin(ScrollTrigger);
+
+        const tl = gsap.timeline();
+        tl.from("#hero-name", { y: 100, opacity: 0, duration: 1, ease: "power4.out" })
+          .to("#hero-sub", { opacity: 1, y: 0, duration: 0.8 }, "-=0.5")
+          .to(".hero-btns", { opacity: 1, y: 0, duration: 0.8 }, "-=0.5");
+
+        gsap.from(".about-card", {
+            scrollTrigger: { trigger: ".about-card", start: "top 80%" },
+            x: -100, opacity: 0, duration: 1
+        });
+
+        gsap.from(".skill-item", {
+            scrollTrigger: { trigger: ".skill-item", start: "top 80%" },
+            x: 100, opacity: 0, duration: 0.8, stagger: 0.2
+        });
+
+        gsap.from(".exp-card", {
+            scrollTrigger: { trigger: "#experience", start: "top 70%" },
+            y: 50, opacity: 0, duration: 1, stagger: 0.3
+        });
+
+        const counters = document.querySelectorAll('.counter');
+        counters.forEach(counter => {
+            const target = +counter.getAttribute('data-target');
+            const isFloat = target % 1 !== 0;
+
+            ScrollTrigger.create({
+                trigger: counter,
+                start: "top 90%",
+                onEnter: () => {
+                    let obj = { val: 0 };
+                    gsap.to(obj, {
+                        val: target,
+                        duration: 2,
+                        onUpdate: () => {
+                            counter.innerText = isFloat
+                                ? obj.val.toFixed(2)
+                                : Math.ceil(obj.val).toLocaleString() + (target > 1000 ? '+' : '');
+                        }
+                    });
+                }
+            });
+        });
+
+        document.addEventListener('mousemove', (e) => {
+            const x = e.clientX / window.innerWidth;
+            const y = e.clientY / window.innerHeight;
+            gsap.to('body', {
+                duration: 2,
+                backgroundImage: `radial-gradient(circle at ${x * 100}% ${y * 100}%, #fff5f7 0%, #f0fff4 50%, #fffdf0 100%)`,
+                ease: 'power2.out'
+            });
+        });
+    </script>
+
+</body>
+</html> 
